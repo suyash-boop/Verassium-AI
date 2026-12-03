@@ -46,23 +46,23 @@ interface ChatInterfaceProps {
 const AI_MODELS = [
   {
     value: "openai/gpt-oss-20b",
-    label: "Open AI",
+    label: "GPT-OSS 20B",
     description: "Fast & balanced - great for most tasks",
   },
   {
-    value: "llama-3.3-70b-versatile",
-    label: "Llama 3.3 70B",
-    description: "More powerful - better reasoning",
+    value: "openai/gpt-oss-120b",
+    label: "GPT-OSS 120B",
+    description: "OpenAI's most powerful open model - strong reasoning",
   },
   {
-    value: "moonshotai/kimi-k2-instruct",
-    label: "Moonshot AI",
-    description: "Creative & long context",
+    value: "qwen/qwen3.8-27b",
+    label: "Qwen 3.8 27B",
+    description: "Alibaba's latest - multilingual & versatile (preview)",
   },
   {
-    value: "llama-3.1-8b-instant",
-    label: "llama instant",
-    description: "Meta's llama intant model",
+    value: "minimaxai/minimax-m2.7",
+    label: "MiniMax M2.7",
+    description: "Agentic & coding focused (preview)",
   },
 ];
 

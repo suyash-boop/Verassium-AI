@@ -18,10 +18,10 @@
 ## ✨ Features
 
 ### 🤖 **Multi-Model AI Support**
-- **Llama 3 8B** - Fast & balanced for most tasks
-- **Llama 3.3 70B** - Advanced reasoning capabilities  
-- **Moonshot AI** - Creative & long context processing
-- **Deepseek R1** - Specialized reasoning model
+- **GPT-OSS 20B** - Fast & balanced for most tasks
+- **GPT-OSS 120B** - Advanced reasoning capabilities
+- **Qwen 3.8 27B** - Multilingual & versatile (preview)
+- **MiniMax M2.7** - Agentic & coding focused (preview)
 
 ### 🎨 **Neobrutalism Design**
 - **Bold Colors**: Vibrant purple, pink, yellow color scheme
@@ -181,7 +181,7 @@ const response = await fetch('/api/chat', {
   headers: { 'Content-Type': 'application/json' },
   body: JSON.stringify({
     message: 'Hello, how can you help me today?',
-    model: 'llama3-8b-8192'
+    model: 'openai/gpt-oss-20b'
   })
 });
 ```
@@ -189,10 +189,10 @@ const response = await fetch('/api/chat', {
 ### Switching AI Models
 ```typescript
 const models = [
-  'llama3-8b-8192',
-  'llama-3.3-70b-versatile', 
-  'moonshotai/kimi-k2-instruct',
-  'deepseek-r1-distill-llama-70b'
+  'openai/gpt-oss-20b',
+  'openai/gpt-oss-120b',
+  'qwen/qwen3.8-27b',
+  'minimaxai/minimax-m2.7'
 ];
 ```
 
